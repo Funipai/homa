@@ -1,0 +1,1251 @@
+# BUILD HOMA — A COMPLETE, WORKING, UNIVERSAL AI APPLICATION
+
+You are not being asked to create a prototype, a demo, a proof of concept, a design mockup, a partial application, or a multi-stage project.
+
+You are being asked to BUILD, IMPLEMENT, TEST, DEBUG, AND FINISH a complete, usable software product in a single execution.
+
+Do not stop at planning.
+
+Do not ask me to approve individual implementation stages.
+
+Do not create an initial UI and leave the remaining features unimplemented.
+
+Do not deliver a roadmap instead of an application.
+
+Do not leave core functionality as placeholders.
+
+Do not simulate AI responses.
+
+Do not create fake integrations.
+
+Do not use mock data to pretend that a feature works.
+
+Implement the complete application to the fullest extent supported by the execution environment, and perform real verification before declaring completion.
+
+# PRODUCT NAME
+
+HOMA
+
+Persian name: هما
+
+Persian slogan: تمام هوش‌ها، یکجا.
+
+English slogan: All AI models. One workspace.
+
+Build HOMA as a premium, independent, universal AI workspace.
+
+The application's primary purpose is to enable users to connect AI services using their own API configurations and interact with different AI models from one unified application.
+
+The application must be independent of a fixed list of providers.
+
+The user must be able to configure custom API connections using:
+
+- Base URL.
+- API Key.
+- Model ID.
+- API Protocol.
+- Custom Endpoint.
+- Authentication configuration.
+- Custom HTTP Headers.
+- Custom Request Parameters.
+
+The user must be able to chat, send images, upload files, analyze documents, manage conversations, switch models, and configure the application.
+
+This is a complete product build request.
+
+---
+
+# 1. IMPLEMENT THE COMPLETE PRODUCT, NOT A PROTOTYPE
+
+Implement the entire application in the current Google AI Studio development environment.
+
+Use the available project files, terminal, package manager, runtime, preview environment and development tools as needed.
+
+Do not stop after creating the UI.
+
+Do not stop after creating the architecture.
+
+Do not stop after writing the initial code.
+
+Do not stop after implementing only the first provider.
+
+Do not stop after implementing text-only chat.
+
+Do not leave the user with instructions to implement the remaining functionality manually.
+
+Continue implementing, integrating, running, testing and fixing the application until the complete product is usable or an actual technical limitation prevents further implementation.
+
+Do not ask the user to continue through separate phases or prompts.
+
+Complete as much as technically possible within this single execution.
+
+If an implementation issue occurs, investigate and fix it rather than abandoning the feature.
+
+If a dependency fails, find a suitable alternative.
+
+If a provider integration fails, inspect the request implementation and correct it.
+
+If a build fails, fix the build.
+
+If a runtime error occurs, investigate and fix it.
+
+Do not silently omit requested features.
+
+---
+
+# 2. PRODUCT ARCHITECTURE
+
+Build HOMA using a modern, modular architecture.
+
+Preferred stack:
+
+- React.
+- TypeScript.
+- Vite.
+- Tailwind CSS.
+- Lucide icons.
+- IndexedDB for persistent application data.
+- Appropriate document processing libraries.
+- Appropriate API streaming libraries or native streaming.
+- A modular AI connection architecture.
+- Reusable UI components.
+
+Use a compatible alternative only if the execution environment requires it.
+
+Build an actual application with real persistence and real integrations.
+
+Create a maintainable project structure.
+
+Do not put the entire application inside one giant component.
+
+Organize the code into modules such as:
+
+- Application shell.
+- UI components.
+- Pages.
+- Chat system.
+- Provider system.
+- Protocol adapters.
+- API connection management.
+- Model management.
+- File processing.
+- Image processing.
+- Local storage.
+- Security.
+- Settings.
+- Localization.
+- Error handling.
+- Export/import.
+- Hooks.
+- Utilities.
+- Types.
+
+The architecture must support adding additional API protocols and providers without rewriting the chat interface.
+
+---
+
+# 3. HOMA BRAND IDENTITY AND UI
+
+Create an original visual identity for HOMA.
+
+The product must feel like a premium AI application, not a generic dashboard.
+
+Visual inspiration may include the quality, simplicity, usability and polish of:
+
+- ChatGPT.
+- Claude.
+- Linear.
+- Raycast.
+- Arc.
+- Modern desktop AI applications.
+
+Do not directly copy their UI.
+
+Create an original design.
+
+The brand should feel:
+
+- Premium.
+- Intelligent.
+- Minimal.
+- Elegant.
+- Modern.
+- Professional.
+- Technological.
+- Calm.
+- Reliable.
+
+Create a distinctive logo for HOMA.
+
+The logo should be suitable for:
+
+- Application sidebar.
+- Desktop interface.
+- Mobile interface.
+- Application icon.
+- PWA icon.
+- Settings.
+
+Use:
+
+- Sophisticated typography.
+- Elegant spacing.
+- Carefully designed surfaces.
+- Subtle borders.
+- Smooth animations.
+- Modern icons.
+- Thoughtful hover states.
+- High-quality empty states.
+- Clear loading states.
+- Responsive design.
+- Strong visual hierarchy.
+
+Avoid:
+
+- Generic dashboard templates.
+- Excessive gradients.
+- Excessive shadows.
+- Unnecessary cards.
+- Huge headers.
+- Clutter.
+- Excessive animation.
+- Fake statistics.
+- Decorative elements that interfere with usability.
+
+Build a premium dark theme as the default.
+
+Also implement light mode and system mode.
+
+Implement configurable accent colors.
+
+---
+
+# 4. UNIVERSAL API CONNECTION SYSTEM
+
+THIS IS THE CORE FEATURE OF HOMA.
+
+HOMA MUST NOT BE RESTRICTED TO PREDEFINED AI PROVIDERS.
+
+Implement a universal, configurable AI connection system.
+
+Users must be able to connect services by manually entering their connection information.
+
+The application must support multiple independently configured API connections.
+
+A connection must not require a predefined provider name.
+
+## Connection creation
+
+Create a polished connection management interface.
+
+Users must be able to create, edit, test, duplicate, enable, disable and delete connections.
+
+Each connection must support:
+
+- Connection Name.
+- Provider Label.
+- Base URL.
+- API Key.
+- API Protocol.
+- Authentication Method.
+- Model ID.
+- Model Display Name.
+- Custom Endpoint Path.
+- API Version.
+- Custom Headers.
+- Custom Request Parameters.
+- Connection Description.
+- Connection Status.
+
+Allow multiple connections.
+
+Persist connection configuration locally.
+
+## Base URL
+
+Users must be able to enter arbitrary valid API URLs.
+
+Do not hardcode provider-specific URLs as the only available options.
+
+Support configurable Base URLs.
+
+Handle URL normalization carefully.
+
+Avoid accidentally duplicating endpoint paths.
+
+Support custom endpoint overrides.
+
+Show the resolved endpoint where possible.
+
+Allow users to configure API paths independently of the Base URL.
+
+The application must work with user-configured endpoints whenever the protocol and networking environment support them.
+
+## API Key
+
+Implement real API key configuration.
+
+Users must be able to:
+
+- Enter API keys.
+- Edit API keys.
+- Replace API keys.
+- Delete API keys.
+- Temporarily reveal API keys.
+- Test connections.
+
+Never hardcode API keys.
+
+Never expose API keys in logs.
+
+Never place API keys in chat messages.
+
+Never place API keys in conversation exports.
+
+Never send API keys to an unrelated developer server.
+
+## Authentication
+
+Implement configurable authentication.
+
+Support:
+
+- Bearer tokens.
+- API keys in custom headers.
+- Custom authentication header names.
+- Query parameter authentication when explicitly configured.
+- No authentication.
+- Advanced configurable authentication where feasible.
+
+## Custom Headers
+
+Implement a complete custom HTTP headers editor.
+
+Users must be able to:
+
+- Add headers.
+- Edit headers.
+- Remove headers.
+- Enable or disable headers.
+- Import headers from JSON.
+- Validate header configuration.
+
+Do not impose a restrictive header whitelist.
+
+## Custom Parameters
+
+Implement an advanced JSON configuration editor.
+
+Allow users to configure arbitrary request parameters where supported by the API.
+
+Include:
+
+- Temperature.
+- Top P.
+- Maximum output tokens.
+- Frequency penalty.
+- Presence penalty.
+- Stop sequences.
+- Provider-specific parameters.
+- Additional JSON fields.
+
+Unknown parameters must not be silently discarded.
+
+Provide JSON validation and error messages.
+
+## Custom Endpoint Paths
+
+Allow endpoint configuration independently of the Base URL.
+
+Examples of possible endpoints:
+
+- /v1/chat/completions
+- /v1/responses
+- /v1/messages
+- /v1/models
+
+These examples must not become hardcoded restrictions.
+
+Allow users to configure custom paths.
+
+Avoid duplicate endpoint paths.
+
+---
+
+# 5. API PROTOCOLS AND PROVIDERS
+
+Implement actual API integrations.
+
+Prioritize these protocols:
+
+1. OpenAI-compatible Chat Completions API.
+2. OpenAI-compatible Responses API where feasible.
+3. Anthropic Messages API.
+4. Google Gemini API.
+
+The universal OpenAI-compatible adapter must be the highest priority.
+
+Implement a reusable OpenAI-compatible adapter that supports:
+
+- Custom Base URL.
+- API key.
+- Custom authentication.
+- Custom headers.
+- Custom model ID.
+- Custom endpoint path.
+- Streaming.
+- Text input.
+- Image input where supported.
+- Custom request parameters.
+- Error parsing.
+- Response parsing.
+- Cancellation.
+
+The application must be able to connect to compatible services even if they are not officially listed in HOMA.
+
+Examples include:
+
+- OpenRouter.
+- DeepSeek.
+- Groq.
+- Together AI.
+- Fireworks AI.
+- Cerebras.
+- SiliconFlow.
+- Private gateways.
+- Proxy services.
+- Self-hosted APIs.
+- LM Studio.
+- Ollama where networking and protocol compatibility permit.
+- Other OpenAI-compatible APIs.
+
+These are examples only.
+
+Do not create a provider whitelist.
+
+The user must be able to connect to compatible endpoints independently of these examples.
+
+Implement dedicated protocol adapters where necessary.
+
+Do not falsely assume that different providers use identical request or response structures.
+
+---
+
+# 6. MODEL MANAGEMENT
+
+Implement complete model management.
+
+Users must be able to:
+
+- Fetch available models from a provider when supported.
+- Add models manually.
+- Edit model configurations.
+- Remove models.
+- Search models.
+- Filter models.
+- Favorite models.
+- View recently used models.
+- Set a default model.
+- Select models from different connections.
+
+Each model configuration must support:
+
+- Model ID.
+- Display Name.
+- Associated Connection.
+- Description.
+- Context Window.
+- Maximum Output Tokens.
+- Vision Capability.
+- File Capability.
+- Streaming Capability.
+- Tool Calling Capability.
+- Reasoning Capability.
+- Audio Capability.
+- Temperature Support.
+- Additional Parameters.
+
+Model capabilities must not be falsely assumed.
+
+Unknown capabilities must be marked as unknown.
+
+Allow users to manually configure model capabilities.
+
+Automatic model discovery must be optional.
+
+The application must work without a models endpoint.
+
+Users must be able to manually configure a model ID and use it.
+
+---
+
+# 7. REAL CONNECTION TESTING
+
+Implement actual connection testing.
+
+A Test Connection button must perform a real request whenever feasible.
+
+The test must not simply validate the URL.
+
+Display:
+
+- Connection status.
+- HTTP status.
+- Response latency.
+- Endpoint information.
+- Authentication errors.
+- Model errors.
+- Rate limits.
+- Network errors.
+- CORS errors.
+- Troubleshooting information.
+
+Distinguish between:
+
+- Configuration validation.
+- Endpoint reachability.
+- Authentication validation.
+- Successful model response.
+
+Do not report successful connectivity if no actual request was performed.
+
+Do not simulate successful API responses.
+
+---
+
+# 8. CHAT INTERFACE
+
+Implement a complete chat interface.
+
+The interface must include:
+
+- Chat history.
+- User messages.
+- AI responses.
+- Model selector.
+- Connection selector.
+- Message input.
+- Attachment button.
+- Image attachment.
+- File attachment.
+- Clipboard image paste.
+- Drag-and-drop.
+- Send button.
+- Stop generation button.
+- Regenerate response.
+- Edit previous user messages.
+- Retry failed messages.
+- Copy message.
+- Copy code.
+- Download attachments.
+- Message timestamps.
+- Streaming responses.
+- Loading indicators.
+- Error states.
+
+## Chat input
+
+The input must support:
+
+- Multiline text.
+- Auto-expanding height.
+- Enter to send.
+- Shift + Enter for newline.
+- Multiple attachments.
+- Drag-and-drop.
+- Clipboard image paste.
+- Attachment previews.
+- Removing attachments before sending.
+
+Do not artificially limit the user to a single attachment.
+
+---
+
+# 9. REAL STREAMING AND REQUEST CANCELLATION
+
+Implement actual response streaming where supported.
+
+Use real streaming APIs.
+
+Support:
+
+- Incremental response rendering.
+- Stop generation.
+- Request cancellation.
+- AbortController where appropriate.
+- Partial response preservation.
+- Handling interrupted responses.
+- Retry after interruption.
+
+Do not simulate streaming using timers.
+
+Do not artificially animate fake text responses.
+
+Streaming must be driven by the actual API response.
+
+---
+
+# 10. IMAGE INPUT
+
+Implement real image input.
+
+Users must be able to:
+
+- Upload images.
+- Paste images.
+- Drag images into the chat.
+- Upload multiple images.
+- Preview images.
+- Remove images.
+- Send images with text.
+- Ask questions about images.
+
+Support common image formats:
+
+- PNG.
+- JPEG.
+- WebP.
+- GIF where supported.
+
+Implement actual image handling and image transmission to the selected model where supported.
+
+Do not pretend a text-only model supports image input.
+
+If the selected model does not support images, display a clear warning.
+
+Do not silently discard images.
+
+---
+
+# 11. FILE AND DOCUMENT PROCESSING
+
+Implement real file processing.
+
+Support:
+
+- PDF.
+- TXT.
+- Markdown.
+- CSV.
+- JSON.
+- DOCX.
+- XLSX.
+- PPTX.
+- Images.
+- Code files.
+
+Use suitable client-side libraries for document extraction where feasible.
+
+Implement:
+
+- File upload.
+- Drag-and-drop.
+- File previews.
+- File metadata.
+- File removal.
+- Multiple attachments.
+- Text extraction.
+- Document summaries.
+- Document analysis.
+- Document questions.
+- Document comparison.
+- Context transmission to the selected AI model.
+
+## PDF
+
+Implement real PDF text extraction.
+
+Where feasible:
+
+- Extract text locally.
+- Process pages.
+- Show page information.
+- Handle errors.
+- Detect PDFs that require OCR.
+
+If OCR is unavailable, clearly explain that limitation.
+
+Do not falsely claim to support scanned PDF extraction.
+
+## DOCX
+
+Implement local DOCX text extraction where feasible.
+
+## XLSX
+
+Implement spreadsheet parsing where feasible.
+
+## PPTX
+
+Implement slide text extraction where feasible.
+
+## CSV
+
+Implement CSV parsing.
+
+## JSON
+
+Implement JSON parsing and validation.
+
+## Large files
+
+Implement appropriate file-size limits.
+
+Use efficient processing.
+
+Handle large document content appropriately.
+
+Do not silently discard extracted text.
+
+Do not falsely claim a document has been analyzed if it has not actually been processed and transmitted to the AI model.
+
+Do not silently upload documents to third-party storage.
+
+Clearly explain which provider receives content when a user sends files.
+
+---
+
+# 12. CONVERSATION MANAGEMENT
+
+Implement a complete conversation management system.
+
+Users must be able to:
+
+- Create conversations.
+- Rename conversations.
+- Delete conversations.
+- Archive conversations.
+- Restore archived conversations.
+- Pin conversations.
+- Search conversations.
+- Create folders.
+- Move conversations between folders.
+- Export conversations.
+- Import conversations.
+- Switch models.
+- Continue conversations.
+- Preserve conversation history.
+
+Implement a polished sidebar.
+
+Search must work across conversation titles and message content where feasible.
+
+Automatically generate titles based on the initial user message using a local heuristic or AI request where appropriate.
+
+Allow manual renaming.
+
+Conversations must persist after browser refreshes and application restarts.
+
+---
+
+# 13. MESSAGE RENDERING
+
+Implement high-quality message rendering.
+
+Support:
+
+- Markdown.
+- Code syntax highlighting.
+- Code copying.
+- Code downloading.
+- Tables.
+- Lists.
+- Mathematical equations.
+- LaTeX.
+- Collapsible long messages.
+- Response regeneration.
+- Message editing.
+- Message copying.
+- Export.
+- Conversation branching where feasible.
+
+Use appropriate libraries.
+
+Ensure Markdown and mathematical rendering work properly.
+
+---
+
+# 14. CUSTOM SYSTEM PROMPTS
+
+Implement complete personalization functionality.
+
+Users must be able to configure:
+
+- Global system prompt.
+- Conversation-specific instructions.
+- Model-specific instructions where appropriate.
+- Custom personas.
+- Preferred language.
+- Preferred response style.
+- Behavior instructions.
+
+Allow reset to default.
+
+Clearly distinguish system instructions from user messages.
+
+---
+
+# 15. STORAGE AND PRIVACY
+
+The application must be local-first.
+
+Use IndexedDB for persistent data.
+
+Persist:
+
+- Conversations.
+- Messages.
+- Folders.
+- Conversation metadata.
+- Application settings.
+- Model configurations.
+- Provider configurations.
+- Attachment metadata.
+- Local attachments where appropriate.
+
+Implement a security-conscious API key storage system.
+
+Prefer a local encrypted credential vault with a user-controlled passphrase.
+
+If a fully secure implementation is not possible within the browser environment, explain the limitations and implement the most practical alternative.
+
+Do not falsely claim browser storage is completely secure.
+
+Do not transmit user data to unrelated servers.
+
+Do not implement unnecessary telemetry.
+
+Do not collect conversation content for analytics.
+
+Do not store API keys in chat history.
+
+Do not include API keys in exported conversations.
+
+Implement:
+
+- Export conversations.
+- Export settings.
+- Import settings.
+- Delete conversations.
+- Delete attachments.
+- Delete API keys.
+- Clear application data.
+- Vault lock/unlock where implemented.
+
+---
+
+# 16. SETTINGS
+
+Create a comprehensive settings interface.
+
+## General
+
+- Language.
+- Theme.
+- Font size.
+- Default connection.
+- Default model.
+- Startup preferences.
+
+## Connections
+
+- Create connections.
+- Edit connections.
+- Delete connections.
+- Test connections.
+- API keys.
+- Base URLs.
+- Authentication.
+- Protocols.
+- Headers.
+- Endpoints.
+- Custom parameters.
+
+## Models
+
+- Model management.
+- Model discovery.
+- Manual model configuration.
+- Model capabilities.
+- Favorites.
+- Default model.
+
+## Personalization
+
+- System prompts.
+- Custom instructions.
+- Response style.
+- Language preferences.
+
+## Appearance
+
+- Dark mode.
+- Light mode.
+- System mode.
+- Accent colors.
+- Font size.
+- Interface density.
+
+## Privacy
+
+- Export data.
+- Import data.
+- Clear data.
+- Remove API keys.
+- Manage local storage.
+- Credential vault.
+
+## About
+
+- Application version.
+- Product information.
+- Privacy information.
+- Supported protocols.
+- Known limitations.
+
+---
+
+# 17. PERSIAN AND ENGLISH
+
+Implement complete multilingual support.
+
+Languages:
+
+- Persian.
+- English.
+
+The default language must be Persian.
+
+Persian must use RTL.
+
+English must use LTR.
+
+Implement:
+
+- Localized UI.
+- Localized menus.
+- Localized errors.
+- Localized settings.
+- Localized dates.
+- Direction switching.
+- RTL layouts.
+- LTR layouts.
+- Proper typography.
+- Appropriate Persian spacing.
+
+Allow language switching without restarting the application.
+
+The Persian interface must feel native.
+
+Do not simply reverse the entire UI.
+
+Handle icons, navigation, text alignment, menus, layout and input appropriately.
+
+---
+
+# 18. RESPONSIVE APPLICATION
+
+Implement a responsive application.
+
+Desktop:
+
+- Sidebar.
+- Conversation history.
+- Navigation.
+- Main chat area.
+- Model selector.
+- Connection management.
+- Settings.
+
+The sidebar must be collapsible.
+
+Mobile:
+
+- Responsive navigation drawer.
+- Touch-friendly controls.
+- Responsive chat input.
+- Mobile attachments.
+- Responsive model selector.
+- Mobile settings.
+- Proper keyboard behavior.
+- No horizontal overflow.
+
+Ensure the application is usable on desktop and mobile.
+
+---
+
+# 19. CORS AND NETWORKING LIMITATIONS
+
+Browser API requests can be restricted by CORS.
+
+Implement accurate error handling.
+
+If a request is blocked by CORS:
+
+- Display a clear explanation.
+- Do not incorrectly report an invalid API key.
+- Do not silently send data through an unrelated server.
+- Do not pretend the request succeeded.
+- Offer an optional local proxy architecture if appropriate.
+- Explain the security implications.
+
+The application must work directly with endpoints that permit browser requests.
+
+An optional local proxy may be implemented if technically feasible, but the application must not require a remote developer-owned server for ordinary direct API usage.
+
+---
+
+# 20. ERROR HANDLING
+
+Implement robust error handling for:
+
+- Invalid API keys.
+- Authentication errors.
+- Rate limits.
+- Network failures.
+- CORS.
+- Unsupported models.
+- Unsupported image input.
+- Unsupported file formats.
+- Document extraction errors.
+- Large files.
+- Model discovery failures.
+- Streaming interruptions.
+- Provider outages.
+- Endpoint errors.
+- JSON validation errors.
+- Configuration errors.
+
+Provide clear and actionable messages.
+
+Do not expose sensitive information.
+
+Do not silently fail.
+
+---
+
+# 21. PERFORMANCE AND RELIABILITY
+
+Optimize the application.
+
+Implement:
+
+- Efficient conversation rendering.
+- Efficient local persistence.
+- Lazy loading where appropriate.
+- Request cancellation.
+- Streaming.
+- Memory-conscious attachment handling.
+- Appropriate caching.
+- Error recovery.
+- Loading states.
+- Retry mechanisms.
+
+Avoid loading every conversation and attachment into memory unnecessarily.
+
+---
+
+# 22. APPLICATION FUNCTIONALITY
+
+Every visible button must work.
+
+Every visible menu must work.
+
+Every visible settings control must work.
+
+Every implemented feature must be connected to actual functionality.
+
+Do not create fake functionality.
+
+Do not create mock AI responses.
+
+Do not simulate successful API connections.
+
+Do not leave major features as placeholders.
+
+Do not use hardcoded AI responses.
+
+Do not claim unsupported features are functional.
+
+If a feature is genuinely impossible in the current environment, document the limitation honestly and implement the best practical alternative.
+
+---
+
+# 23. BUILD, RUN, TEST AND FIX
+
+You must perform real development and verification.
+
+Use the available environment.
+
+Install required dependencies.
+
+Create the application.
+
+Run the application.
+
+Run the build.
+
+Check TypeScript errors.
+
+Check runtime errors.
+
+Check the available preview.
+
+Test the implemented application.
+
+Fix errors encountered.
+
+Do not stop when the application first renders.
+
+Do not stop after the first successful build.
+
+Verify the actual functionality where feasible.
+
+Test:
+
+- Application startup.
+- UI navigation.
+- Persian RTL.
+- English LTR.
+- Responsive behavior.
+- Connection creation.
+- Connection editing.
+- Connection deletion.
+- API key configuration.
+- Base URL configuration.
+- Authentication.
+- Custom headers.
+- Custom endpoint paths.
+- JSON configuration.
+- Connection testing.
+- Manual model configuration.
+- Model discovery.
+- Real AI requests where credentials are available.
+- Streaming where supported.
+- Request cancellation.
+- Model switching.
+- Image attachments.
+- Clipboard image paste.
+- File attachments.
+- Document extraction.
+- Conversation persistence.
+- Conversation search.
+- Conversation folders.
+- Conversation export.
+- Import.
+- Settings persistence.
+- Error handling.
+
+If API keys are unavailable, test the connection configuration, request construction and error handling without inventing successful API responses.
+
+Do not claim a real AI response was tested unless an actual response was received.
+
+If automated testing tools are available, use them.
+
+If browser preview testing is available, use it.
+
+Fix errors discovered during testing.
+
+---
+
+# 24. SINGLE-EXECUTION COMPLETION
+
+This is a single-execution product build.
+
+Do not split this request into multiple user-approved phases.
+
+Do not stop and ask me to continue.
+
+Do not respond with a plan.
+
+Do not respond with an architecture proposal.
+
+Do not respond with a mockup.
+
+Do not respond with an incomplete implementation and a list of future steps.
+
+Do not require me to provide additional prompts for implementing the core product.
+
+Make reasonable engineering decisions independently.
+
+Implement the entire application in the current execution.
+
+Prioritize actual functionality over decorative features.
+
+Prioritize universal API connectivity over unnecessary complexity.
+
+Prioritize reliable storage and real AI requests over fake features.
+
+Prioritize a polished and usable interface over decorative dashboard elements.
+
+Continue until the application is complete to the fullest extent possible in the available environment.
+
+---
+
+# 25. FINAL RESULT
+
+The final deliverable must be a fully implemented HOMA application.
+
+The user must be able to:
+
+1. Open HOMA.
+2. Create a custom AI connection.
+3. Enter a Base URL.
+4. Enter an API key.
+5. Configure the protocol.
+6. Enter a Model ID.
+7. Configure custom headers.
+8. Configure custom parameters.
+9. Test the connection.
+10. Chat with a real AI model.
+11. Stream responses where supported.
+12. Stop responses.
+13. Switch models.
+14. Send images.
+15. Upload documents.
+16. Ask questions about documents.
+17. Create and manage conversations.
+18. Search conversations.
+19. Organize conversations.
+20. Export and import data.
+21. Configure the application.
+22. Use Persian RTL.
+23. Switch to English LTR.
+24. Use the application on desktop and mobile.
+
+The application must be a real, working AI client.
+
+The application must not be restricted to predefined providers.
+
+The custom API configuration system must be a first-class feature.
+
+The application must use the name:
+
+HOMA — هما
+
+Persian slogan:
+
+تمام هوش‌ها، یکجا.
+
+Build the complete application now.
+
+Do not stop at planning, UI generation, mockups or partial implementations.
+
+Implement, run, test, debug, fix and finish the product.
+
+At completion, provide an honest report summarizing:
+
+- What was implemented.
+- Which integrations are functional.
+- Which protocols are supported.
+- Which file formats are supported.
+- Which features were actually tested.
+- Actual test results.
+- Build status.
+- Known limitations.
+- Any functionality that could not be implemented.
+- How to launch and use the finished application.
+
+Do not claim success for untested functionality.
+
+Your primary objective is to deliver the actual usable application, not merely describe how it could be built.

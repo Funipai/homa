@@ -1,0 +1,6 @@
+{
+  "name": "HOMA — هما",
+  "description": "All AI models. One workspace. Universal configurable AI client supporting custom Base URLs, OpenAI-compatible, Anthropic, and Gemini APIs with local encrypted vault and document analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

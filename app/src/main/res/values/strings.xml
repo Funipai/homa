@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">HOMA — هما</string>
+    <string name="slogan_fa">تمام هوش‌ها، یکجا.</string>
+    <string name="slogan_en">All AI models. One workspace.</string>
+    <string name="accessibility_service_label">HOMA Device Automation</string>
+    <string name="accessibility_service_description">Allows HOMA Agentic Mode to read visible screen elements and perform taps, scrolling, and text entry inside apps only when you ask it to automate a task.</string>
+</resources>
